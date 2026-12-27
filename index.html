@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ ೨೦೨೭ | Namma Kannada Calendar 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Serif+Kannada:wght@600;700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --saffron:#FF9933;
+  --saffron-deep:#E07A1F;
+  --cream:#FFF8E7;
+  --cream-2:#FBEFD0;
+  --white:#FFFFFF;
+  --maroon:#8B1A1A;
+  --maroon-deep:#5E1010;
+  --ink:#2B1B12;
+  --muted:#7A5F4E;
+  --gold:#C9A227;
+  --line:#EAD9B5;
+  --c-religious:#E07A1F;
+  --c-harvest:#4E8A3A;
+  --c-state:#B3261E;
+  --c-national:#1F5F8B;
+  --c-christian:#7B4FA0;
+  --shadow:0 6px 22px rgba(94,16,16,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans Kannada","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 10% 0%,rgba(255,153,51,.12),transparent 40%),
+    radial-gradient(circle at 90% 100%,rgba(139,26,26,.08),transparent 45%),
+    var(--cream);
+  min-height:100vh;line-height:1.6;
+}
+h1,h2,h3{font-family:"Noto Serif Kannada",Georgia,serif;color:var(--maroon-deep);line-height:1.3}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.hidden{display:none!important}
+
+/* ---------- Header ---------- */
+.topbar{
+  background:linear-gradient(135deg,var(--maroon) 0%,var(--maroon-deep) 100%);
+  color:var(--cream);position:sticky;top:0;z-index:50;
+  box-shadow:0 4px 16px rgba(0,0,0,.2);
+}
+.topbar-inner{max-width:1200px;margin:auto;display:flex;align-items:center;gap:16px;padding:12px 18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand-mark{
+  width:46px;height:46px;border-radius:50%;
+  background:radial-gradient(circle,var(--saffron) 0 55%,var(--gold) 56% 62%,var(--maroon) 63%);
+  display:grid;place-items:center;font-family:"Noto Serif Kannada",serif;font-weight:700;color:var(--maroon-deep);font-size:20px;
+  box-shadow:0 0 0 3px rgba(255,248,231,.25);
+}
+.brand-title{font-family:"Noto Serif Kannada",serif;font-weight:700;font-size:19px;line-height:1.2}
+.brand-sub{font-size:12px;opacity:.8;letter-spacing:.5px}
+nav.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav.tabs a{
+  color:var(--cream);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:14px;opacity:.9;transition:.2s;
+}
+nav.tabs a:hover{background:rgba(255,248,231,.12);opacity:1}
+nav.tabs a.active{background:var(--saffron);color:var(--maroon-deep);font-weight:700;opacity:1}
+.lang-toggle{
+  background:transparent;border:1.5px solid var(--gold);color:var(--cream);
+  padding:6px 14px;border-radius:999px;font-size:13px;
+}
+.lang-toggle:hover{background:var(--gold);color:var(--maroon-deep)}
+
+/* ---------- Layout ---------- */
+main{max-width:1200px;margin:auto;padding:24px 18px 60px}
+.page{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.card{
+  background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);
+  border:1px solid var(--line);padding:20px;
+}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.section-head h2{font-size:26px}
+.section-head p{color:var(--muted);font-size:14px}
+.ornament{
+  height:14px;margin:6px 0 14px;
+  background:
+    radial-gradient(circle,var(--saffron) 3px,transparent 4px) center/28px 14px repeat-x;
+  opacity:.8;
+}
+.btn{
+  background:var(--saffron);color:var(--maroon-deep);border:none;border-radius:10px;
+  padding:9px 16px;font-weight:600;font-size:14px;transition:.2s;
+  box-shadow:0 2px 0 var(--saffron-deep);
+}
+.btn:hover{background:#ffab52;transform:translateY(-1px)}
+.btn:active{transform:translateY(1px);box-shadow:none}
+.btn.ghost{background:transparent;color:var(--maroon);box-shadow:none;border:1.5px solid var(--line)}
+.btn.ghost:hover{background:var(--cream-2)}
+.btn.maroon{background:var(--maroon);color:var(--cream);box-shadow:0 2px 0 var(--maroon-deep)}
+.btn.maroon:hover{background:#a02323}
+.btn.small{padding:6px 11px;font-size:13px}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=text],input[type=date],input[type=search],select{
+  border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;background:#fff;color:var(--ink);outline:none;
+}
+input:focus,select:focus{border-color:var(--saffron);box-shadow:0 0 0 3px rgba(255,153,51,.2)}
+
+/* ---------- Home ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--maroon) 0%,#A62A1E 55%,var(--saffron) 140%);
+  color:var(--cream);border-radius:22px;padding:36px 30px;box-shadow:var(--shadow);
+}
+.hero::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;
+  border:2px dashed rgba(255,248,231,.25);
+}
+.hero::before{
+  content:"";position:absolute;right:30px;bottom:-40px;width:180px;height:180px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,248,231,.18),transparent 70%);
+}
+.hero h1{color:var(--cream);font-size:clamp(30px,5vw,48px);margin-bottom:6px}
+.hero .year{font-family:"Cormorant Garamond",serif;font-size:clamp(40px,7vw,72px);color:var(--saffron);font-weight:700;line-height:1}
+.hero p{opacity:.92;max-width:620px;margin-top:10px}
+.home-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:20px}
+@media(max-width:900px){.home-grid{grid-template-columns:1fr}}
+.today-big{font-size:54px;font-weight:700;color:var(--maroon);line-height:1}
+.today-meta{color:var(--muted);margin-top:6px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px;margin-top:14px}
+.kv div:nth-child(odd){color:var(--muted)}
+.countdown{font-size:30px;font-weight:700;color:var(--maroon)}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.quick a{
+  display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:16px;transition:.2s;
+}
+.quick a:hover{transform:translateY(-3px);border-color:var(--saffron);box-shadow:var(--shadow)}
+.quick b{display:block;color:var(--maroon);font-family:"Noto Serif Kannada",serif;font-size:17px}
+.quick span{font-size:13px;color:var(--muted)}
+.list{list-style:none;display:grid;gap:8px}
+.list li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;background:var(--cream);border:1px solid var(--line)}
+.empty{color:var(--muted);font-size:14px;padding:10px 0}
+
+/* ---------- Legend / chips ---------- */
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+.chip{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink);
+}
+.chip.on{background:var(--maroon);color:var(--cream);border-color:var(--maroon)}
+
+/* ---------- Calendar ---------- */
+.cal-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.month-title{font-family:"Noto Serif Kannada",serif;font-size:clamp(22px,3.5vw,32px);color:var(--maroon-deep);text-align:center;min-width:240px}
+.month-title small{display:block;font-family:"Cormorant Garamond",serif;font-size:16px;color:var(--muted);letter-spacing:1px}
+.cal-layout{display:grid;grid-template-columns:1fr 320px;gap:18px}
+@media(max-width:980px){.cal-layout{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.wd{text-align:center;font-weight:700;font-size:13px;color:var(--maroon);padding:8px 0;background:var(--cream-2);border-radius:8px}
+.wd.sun{color:var(--c-state)}
+.day{
+  position:relative;min-height:74px;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:6px;text-align:left;transition:.15s;display:flex;flex-direction:column;justify-content:space-between;
+}
+.day:hover{border-color:var(--saffron);transform:translateY(-1px);box-shadow:var(--shadow)}
+.day .num{font-size:19px;font-weight:700;color:var(--ink)}
+.day.sun .num{color:var(--c-state)}
+.day.blank{background:transparent;border:none;cursor:default;box-shadow:none;transform:none}
+.day.today{background:linear-gradient(135deg,#FFE3B3,#FFD08A);border:2px solid var(--maroon)}
+.day.today::before{content:"ಇಂದು";position:absolute;top:-9px;right:6px;background:var(--maroon);color:var(--cream);font-size:10px;padding:1px 7px;border-radius:8px}
+.day.selected{outline:3px solid var(--saffron);outline-offset:1px}
+.day .evs{display:flex;gap:3px;flex-wrap:wrap;margin-top:4px}
+.day .evs i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.day .tag{font-size:10px;line-height:1.2;color:var(--muted);margin-top:2px;overflow:hidden;max-height:2.4em}
+.day.holiday .num::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--c-state);margin-left:4px;vertical-align:middle}
+.side h3{font-size:20px;margin-bottom:4px}
+.side .sub{color:var(--muted);font-size:14px;margin-bottom:12px}
+.side form{display:grid;gap:8px;margin-top:14px}
+.side form input{width:100%}
+.reminder-item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:var(--cream);border:1px solid var(--line);margin-top:6px;font-size:14px}
+.reminder-item button{background:none;border:none;color:var(--c-state);font-size:18px;line-height:1}
+
+/* ---------- Yearly ---------- */
+.year-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.mini{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 2px 10px rgba(94,16,16,.05);cursor:pointer;transition:.2s}
+.mini:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--saffron)}
+.mini h3{font-size:17px;text-align:center;margin-bottom:8px}
+.mini .mgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:12px}
+.mini .mgrid span{padding:3px 0;border-radius:6px;color:var(--ink)}
+.mini .mgrid .h{color:var(--maroon);font-weight:700;font-size:11px}
+.mini .mgrid .sun{color:var(--c-state)}
+.mini .mgrid .t{background:var(--maroon);color:var(--cream);font-weight:700}
+.mini .mgrid .f{box-shadow:inset 0 -3px 0 var(--saffron)}
+.mini .mgrid .e{visibility:hidden}
+
+/* ---------- Festivals ---------- */
+.fest-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.fest-controls input[type=search]{flex:1;min-width:220px;max-width:420px}
+.fest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin-top:18px}
+.fest{
+  background:#fff;border-radius:16px;border:1px solid var(--line);overflow:hidden;cursor:pointer;
+  transition:.2s;box-shadow:0 2px 10px rgba(94,16,16,.05);display:flex;flex-direction:column;
+}
+.fest:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.fest-band{height:8px}
+.fest-body{padding:16px 16px 18px;display:grid;gap:6px}
+.fest-kn{font-family:"Noto Serif Kannada",serif;font-size:20px;color:var(--maroon-deep);font-weight:700}
+.fest-en{font-size:14px;color:var(--muted)}
+.fest-date{font-size:14px;font-weight:600}
+.pill{display:inline-block;font-size:11px;padding:2px 9px;border-radius:999px;color:#fff;width:max-content}
+.pill.pending{background:#9C8C7E}
+.fest-actions{display:flex;gap:6px;margin-top:6px}
+.notice{
+  background:#FFF3DC;border:1px solid #F3D28A;border-left:5px solid var(--saffron);border-radius:12px;padding:12px 16px;font-size:14px;margin-bottom:14px;
+}
+
+/* ---------- Modal ---------- */
+.modal-bg{position:fixed;inset:0;background:rgba(43,27,18,.55);display:grid;place-items:center;z-index:100;padding:16px;backdrop-filter:blur(2px)}
+.modal{
+  background:var(--cream);border-radius:20px;max-width:560px;width:100%;max-height:90vh;overflow:auto;
+  box-shadow:0 20px 60px rgba(0,0,0,.35);border:2px solid var(--gold);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+.modal-head{padding:22px 24px 14px;border-bottom:1px dashed var(--gold);position:relative}
+.modal-head h2{font-size:28px}
+.modal-head .en{font-size:16px;color:var(--muted)}
+.modal-x{position:absolute;right:14px;top:12px;background:none;border:none;font-size:26px;color:var(--maroon);line-height:1}
+.modal-body{padding:18px 24px 24px;display:grid;gap:14px}
+.modal-body h4{font-family:"Noto Serif Kannada",serif;color:var(--maroon);font-size:16px;margin-bottom:2px}
+.modal-body p{font-size:15px}
+
+/* ---------- Panchanga ---------- */
+.pan-top{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin-bottom:16px}
+.pan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.pan-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 2px 10px rgba(94,16,16,.05)}
+.pan-box .lbl{font-size:13px;color:var(--muted)}
+.pan-box .val{font-size:22px;font-weight:700;color:var(--maroon);margin-top:4px}
+.pan-box .val.na{font-size:14px;font-weight:400;color:var(--muted)}
+.pan-box.inauspicious{border-left:5px solid var(--c-state)}
+.pan-box.neutral{border-left:5px solid var(--c-national)}
+.pan-box.good{border-left:5px solid var(--c-harvest)}
+.pan-box.sun{border-left:5px solid var(--saffron)}
+
+/* ---------- Holidays & About ---------- */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--cream-2);color:var(--maroon-deep);font-family:"Noto Serif Kannada",serif}
+tr:hover td{background:#FFFBF0}
+.about p{margin-bottom:12px;font-size:16px}
+.about h3{margin:18px 0 8px}
+.feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px}
+.feature-list div{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:15px}
+
+footer{
+  text-align:center;color:var(--muted);font-size:13px;padding:24px 16px 36px;border-top:1px solid var(--line);margin-top:20px
+}
+.toast{
+  position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--maroon-deep);color:var(--cream);
+  padding:10px 18px;border-radius:999px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:200;transition:.3s;opacity:0;pointer-events:none
+}
+.toast.show{opacity:1}
+
+/* ---------- Responsive ---------- */
+@media(max-width:720px){
+  .topbar-inner{padding:10px 12px}
+  nav.tabs{order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+  nav.tabs a{white-space:nowrap}
+  .lang-toggle{margin-left:auto}
+  main{padding:18px 12px 48px}
+  .day{min-height:56px;padding:4px}
+  .day .num{font-size:15px}
+  .day .tag{display:none}
+  .wd{font-size:11px;padding:6px 0}
+  .hero{padding:26px 20px}
+  .today-big{font-size:42px}
+  .grid{gap:4px}
+}
+
+/* ---------- Print ---------- */
+@media print{
+  body{background:#fff}
+  .topbar,.no-print,footer,.side,.toast,.modal-bg{display:none!important}
+  main{padding:0;max-width:none}
+  .card{box-shadow:none;border:none}
+  .cal-layout{display:block}
+  .day{min-height:60px;break-inside:avoid}
+  .day.today::before{display:none}
+  .page{animation:none}
+  .year-grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar no-print">
+  <div class="topbar-inner">
+    <a class="brand" href="#home">
+      <div class="brand-mark">ಕ</div>
+      <div>
+        <div class="brand-title" data-i18n="siteName">ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್</div>
+        <div class="brand-sub">೨೦೨೭ · KARNATAKA · 2027</div>
+      </div>
+    </a>
+    <nav class="tabs" id="nav">
+      <a href="#home" data-page="home" data-i18n="navHome">ಮುಖಪುಟ</a>
+      <a href="#monthly" data-page="monthly" data-i18n="navMonthly">ಮಾಸಿಕ</a>
+      <a href="#yearly" data-page="yearly" data-i18n="navYearly">ವಾರ್ಷಿಕ</a>
+      <a href="#festivals" data-page="festivals" data-i18n="navFestivals">ಹಬ್ಬಗಳು</a>
+      <a href="#panchanga" data-page="panchanga" data-i18n="navPanchanga">ಪಂಚಾಂಗ</a>
+      <a href="#holidays" data-page="holidays" data-i18n="navHolidays">ರಜೆಗಳು</a>
+      <a href="#about" data-page="about" data-i18n="navAbout">ನಮ್ಮ ಬಗ್ಗೆ</a>
+    </nav>
+    <button class="lang-toggle" id="langBtn" aria-label="Language">English</button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HOME ================= -->
+<section class="page" id="page-home" data-page="home">
+  <div class="hero">
+    <div class="year">೨೦೨೭</div>
+    <h1 data-i18n="heroTitle">ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್</h1>
+    <p data-i18n="heroText">ಕರ್ನಾಟಕದ ಹಬ್ಬಗಳು, ರಜೆಗಳು, ದೈನಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ನೆನಪಿನ ಪಟ್ಟಿ, ಎಲ್ಲವೂ ಒಂದೇ ಕಡೆ.</p>
+  </div>
+
+  <div class="home-grid">
+    <div class="card">
+      <div class="lbl" style="color:var(--muted);font-size:14px" data-i18n="todayLabel">ಇಂದು</div>
+      <div class="today-big" id="homeToday">—</div>
+      <div class="today-meta" id="homeTodayMeta">—</div>
+      <div class="kv" id="homeKv"></div>
+    </div>
+    <div class="card">
+      <div class="lbl" style="color:var(--muted);font-size:14px" data-i18n="nextFestival">ಮುಂದಿನ ಹಬ್ಬ</div>
+      <div id="nextFest" style="margin-top:8px"></div>
+      <div class="ornament" style="margin-top:14px"></div>
+      <h3 style="font-size:18px" data-i18n="myReminders">ನನ್ನ ಜ್ಞಾಪನೆಗಳು</h3>
+      <ul class="list" id="homeReminders" style="margin-top:10px"></ul>
+    </div>
+  </div>
+
+  <div class="quick">
+    <a href="#monthly"><b data-i18n="qMonthly">ಮಾಸಿಕ ಕ್ಯಾಲೆಂಡರ್</b><span data-i18n="qMonthlyS">ತಿಂಗಳ ವೀಕ್ಷಣೆ</span></a>
+    <a href="#yearly"><b data-i18n="qYearly">ವಾರ್ಷಿಕ ಕ್ಯಾಲೆಂಡರ್</b><span data-i18n="qYearlyS">ಇಡೀ ವರ್ಷ ಒಂದೇ ನೋಟದಲ್ಲಿ</span></a>
+    <a href="#festivals"><b data-i18n="qFest">ಹಬ್ಬಗಳ ಪಟ್ಟಿ</b><span data-i18n="qFestS">ವಿವರಗಳು ಮತ್ತು ಹುಡುಕಾಟ</span></a>
+    <a href="#panchanga"><b data-i18n="qPan">ದೈನಂದಿನ ಪಂಚಾಂಗ</b><span data-i18n="qPanS">ರಾಹು ಕಾಲ, ಯಮಗಂಡ, ಗುಳಿಕ</span></a>
+    <a href="#holidays"><b data-i18n="qHol">ಸರ್ಕಾರಿ ರಜೆಗಳು</b><span data-i18n="qHolS">ರಾಷ್ಟ್ರೀಯ ಮತ್ತು ರಾಜ್ಯ</span></a>
+  </div>
+</section>
+
+<!-- ================= MONTHLY ================= -->
+<section class="page hidden" id="page-monthly" data-page="monthly">
+  <div class="cal-toolbar">
+    <div class="btn-row">
+      <button class="btn ghost" id="prevM" aria-label="Previous">‹</button>
+      <button class="btn ghost" id="nextM" aria-label="Next">›</button>
+      <button class="btn" id="todayBtn" data-i18n="btnToday">ಇಂದಿಗೆ ಹಿಂತಿರುಗಿ</button>
+    </div>
+    <div class="month-title" id="monthTitle"></div>
+    <div class="btn-row no-print">
+      <button class="btn ghost small" id="printBtn" data-i18n="btnPrint">ಮುದ್ರಿಸಿ</button>
+      <button class="btn maroon small" id="pdfBtn" data-i18n="btnPdf">PDF ಆಗಿ ಉಳಿಸಿ</button>
+    </div>
+  </div>
+  <div class="legend no-print" style="margin-bottom:12px">
+    <span><i class="dot" style="background:var(--c-religious)"></i><span data-i18n="catReligious">ಧಾರ್ಮಿಕ</span></span>
+    <span><i class="dot" style="background:var(--c-harvest)"></i><span data-i18n="catHarvest">ಸುಗ್ಗಿ</span></span>
+    <span><i class="dot" style="background:var(--c-state)"></i><span data-i18n="catState">ರಾಜ್ಯ</span></span>
+    <span><i class="dot" style="background:var(--c-national)"></i><span data-i18n="catNational">ರಾಷ್ಟ್ರೀಯ</span></span>
+    <span><i class="dot" style="background:var(--c-christian)"></i><span data-i18n="catChristian">ಕ್ರೈಸ್ತ</span></span>
+  </div>
+  <div class="cal-layout">
+    <div class="card"><div class="grid" id="monthGrid"></div></div>
+    <aside class="card side no-print" id="sidePanel"></aside>
+  </div>
+</section>
+
+<!-- ================= YEARLY ================= -->
+<section class="page hidden" id="page-yearly" data-page="yearly">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="yearTitle">೨೦೨೭ ವಾರ್ಷಿಕ ಕ್ಯಾಲೆಂಡರ್</h2>
+      <p data-i18n="yearSub">ತಿಂಗಳ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ ವಿವರವಾದ ವೀಕ್ಷಣೆ ನೋಡಿ.</p>
+    </div>
+    <div class="btn-row no-print">
+      <button class="btn ghost small" id="printYearBtn" data-i18n="btnPrint">ಮುದ್ರಿಸಿ</button>
+      <button class="btn maroon small" id="pdfYearBtn" data-i18n="btnPdf">PDF ಆಗಿ ಉಳಿಸಿ</button>
+    </div>
+  </div>
+  <div class="year-grid" id="yearGrid"></div>
+</section>
+
+<!-- ================= FESTIVALS ================= -->
+<section class="page hidden" id="page-festivals" data-page="festivals">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="festTitle">ಕರ್ನಾಟಕ ಮತ್ತು ಭಾರತೀಯ ಹಬ್ಬಗಳು</h2>
+      <p data-i18n="festSub">೨೦೨೭ರ ಹಬ್ಬಗಳ ವಿವರ, ಸಾಂಸ್ಕೃತಿಕ ಮಹತ್ವ ಮತ್ತು ಆಚರಣೆ.</p>
+    </div>
+  </div>
+  <div class="notice" id="festNotice"></div>
+  <div class="fest-controls">
+    <input type="search" id="festSearch" placeholder="Search festival / ಹಬ್ಬ ಹುಡುಕಿ…">
+    <div class="legend" id="festLegend"></div>
+  </div>
+  <div class="chips" id="festChips"></div>
+  <div class="fest-grid" id="festGrid"></div>
+</section>
+
+<!-- ================= PANCHANGA ================= -->
+<section class="page hidden" id="page-panchanga" data-page="panchanga">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="panTitle">ದೈನಂದಿನ ಪಂಚಾಂಗ</h2>
+      <p id="panPlace">ಬೆಂಗಳೂರು · 12.97°N, 77.59°E · IST</p>
+    </div>
+  </div>
+  <div class="pan-top no-print">
+    <div>
+      <label style="font-size:13px;color:var(--muted)" data-i18n="chooseDate">ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ</label><br>
+      <input type="date" id="panDate" min="2027-01-01" max="2027-12-31">
+    </div>
+    <div class="btn-row">
+      <button class="btn ghost small" id="panPrev">‹ <span data-i18n="prevDay">ಹಿಂದಿನ ದಿನ</span></button>
+      <button class="btn ghost small" id="panNext"><span data-i18n="nextDay">ಮುಂದಿನ ದಿನ</span> ›</button>
+      <button class="btn small" id="panToday" data-i18n="btnToday">ಇಂದು</button>
+    </div>
+  </div>
+  <div class="notice" data-i18n="panNotice">ಸೂರ್ಯೋದಯ/ಸೂರ್ಯಾಸ್ತ ಸಮಯ ಮತ್ತು ರಾಹು/ಯಮಗಂಡ/ಗುಳಿಕ ಕಾಲಗಳನ್ನು ಬೆಂಗಳೂರಿನ ಅಕ್ಷಾಂಶ/ರೇಖಾಂಶದಿಂದ ಲೆಕ್ಕಹಾಕಲಾಗಿದೆ (ಅಂದಾಜು ±೧–೨ ನಿಮಿಷ). ತಿಥಿ, ನಕ್ಷತ್ರ, ಯೋಗ, ಕರಣ ಮೌಲ್ಯಗಳನ್ನು ಕರ್ನಾಟಕ ಪಂಚಾಂಗದಿಂದ ಸೇರಿಸಬೇಕು.</div>
+  <div class="pan-grid" id="panGrid"></div>
+</section>
+
+<!-- ================= HOLIDAYS ================= -->
+<section class="page hidden" id="page-holidays" data-page="holidays">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="holTitle">೨೦೨೭ ಸರ್ಕಾರಿ ರಜಾ ದಿನಗಳು</h2>
+      <p data-i18n="holSub">ರಾಷ್ಟ್ರೀಯ ಮತ್ತು ರಾಜ್ಯ ರಜಾ ದಿನಗಳ ಪಟ್ಟಿ.</p>
+    </div>
+  </div>
+  <div class="notice" data-i18n="holNotice">ಈ ಪಟ್ಟಿಯಲ್ಲಿ ಸ್ಥಿರ ದಿನಾಂಕದ ರಜೆಗಳು ಮಾತ್ರ ಇವೆ. ಚಂದ್ರಮಾನ ಆಧಾರಿತ ರಾಜ್ಯ ರಜೆಗಳನ್ನು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಅಧಿಸೂಚನೆ ಬಂದ ನಂತರ ಸೇರಿಸಲಾಗುತ್ತದೆ.</div>
+  <div class="card" style="padding:0;overflow:auto">
+    <table>
+      <thead><tr>
+        <th data-i18n="thDate">ದಿನಾಂಕ</th>
+        <th data-i18n="thWeekday">ವಾರ</th>
+        <th data-i18n="thName">ರಜೆ</th>
+        <th data-i18n="thType">ವಿಧ</th>
+      </tr></thead>
+      <tbody id="holBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="page hidden about" id="page-about" data-page="about">
+  <div class="section-head"><div><h2 data-i18n="aboutTitle">ನಮ್ಮ ಬಗ್ಗೆ</h2></div></div>
+  <div class="card">
+    <p data-i18n="about1">ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ ಕರ್ನಾಟಕದ ಜನರಿಗಾಗಿ ರೂಪಿಸಲಾದ ೨೦೨೭ರ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ ತಾಣ. ದಿನಾಂಕ, ವಾರ, ಹಬ್ಬ, ರಜೆ ಮತ್ತು ಪಂಚಾಂಗ ಮಾಹಿತಿಯನ್ನು ಒಂದೇ ಕಡೆ ನೀಡುವುದು ಇದರ ಉದ್ದೇಶ.</p>
+    <p data-i18n="about2">ದಿನಾಂಕ ಲೆಕ್ಕಾಚಾರ, ವಾರದ ದಿನಗಳು ಮತ್ತು ಸೂರ್ಯೋದಯ/ಸೂರ್ಯಾಸ್ತ ಸಮಯಗಳನ್ನು ಸ್ಥಳೀಯ ಭೌಗೋಳಿಕ ಮಾಹಿತಿಯಿಂದ ನೇರವಾಗಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ. ಚಂದ್ರಮಾನ ಆಧಾರಿತ ಹಬ್ಬಗಳ ದಿನಾಂಕಗಳು ಕರ್ನಾಟಕ ಪಂಚಾಂಗ ಅಧಿಕೃತಗೊಳಿಸಿದ ನಂತರ ಮಾತ್ರ ಪ್ರಕಟವಾಗುತ್ತವೆ.</p>
+    <h3 data-i18n="aboutFeat">ಸೌಲಭ್ಯಗಳು</h3>
+    <div class="feature-list">
+      <div>ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಭಾಷೆ</div>
+      <div>ಹಬ್ಬ ಹುಡುಕಾಟ ಮತ್ತು ವಿವರಗಳು</div>
+      <div>ವೈಯಕ್ತಿಕ ಜ್ಞಾಪನೆಗಳು (ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತವೆ)</div>
+      <div>ಮುದ್ರಣ ಮತ್ತು PDF ಉಳಿತಾಯ</div>
+      <div>ಹಬ್ಬಗಳ ಮಾಹಿತಿ ಹಂಚಿಕೊಳ್ಳಿ</div>
+    </div>
+    <h3 data-i18n="aboutNote">ಗಮನಿಸಿ</h3>
+    <p data-i18n="about3">ಹಬ್ಬ ಆಚರಣೆ ಸ್ಥಳ, ಪಂಥ ಮತ್ತು ಕುಟುಂಬ ಸಂಪ್ರದಾಯಗಳ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅಧಿಕೃತ ದಿನಾಂಕಕ್ಕಾಗಿ ಸ್ಥಳೀಯ ಪಂಚಾಂಗ ಅಥವಾ ಸರ್ಕಾರಿ ಅಧಿಸೂಚನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div>© ೨೦೨೭ ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ · Namma Kannada Calendar</div>
+</footer>
+
+<div class="modal-bg hidden" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" id="modalInner"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ — ೨೦೨೭
+   ========================================================= */
+
+const YEAR = 2027;
+const LOC = { name: "ಬೆಂಗಳೂರು", lat: 12.9716, lon: 77.5946, tz: 5.5 };
+const TZ_NAME = "Asia/Kolkata";
+
+/* ---------- Kannada helpers ---------- */
+const KN_DIGITS = ["೦","೧","೨","೩","೪","೫","೬","೭","೮","೯"];
+const kn = n => String(n).replace(/\d/g, d => KN_DIGITS[d]);
+const KN_MONTHS = ["ಜನವರಿ","ಫೆಬ್ರವರಿ","ಮಾರ್ಚ್","ಏಪ್ರಿಲ್","ಮೇ","ಜೂನ್","ಜುಲೈ","ಆಗಸ್ಟ್","ಸೆಪ್ಟೆಂಬರ್","ಅಕ್ಟೋಬರ್","ನವೆಂಬರ್","ಡಿಸೆಂಬರ್"];
+const EN_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const KN_WEEKDAYS = ["ಭಾನುವಾರ","ಸೋಮವಾರ","ಮಂಗಳವಾರ","ಬುಧವಾರ","ಗುರುವಾರ","ಶುಕ್ರವಾರ","ಶನಿವಾರ"];
+const KN_WD_SHORT = ["ಭಾನು","ಸೋಮ","ಮಂಗಳ","ಬುಧ","ಗುರು","ಶುಕ್ರ","ಶನಿ"];
+const EN_WEEKDAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const EN_WD_SHORT = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+
+const pad = n => String(n).padStart(2, "0");
+const keyOf = (y, m, d) => `${y}-${pad(m + 1)}-${pad(d)}`; // m is 0-based
+const parseKey = k => { const [y, m, d] = k.split("-").map(Number); return { y, m: m - 1, d }; };
+const weekdayOf = (y, m, d) => new Date(Date.UTC(y, m, d)).getUTCDay();
+const daysInMonth = (y, m) => new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+const dayOfYear = (y, m, d) => Math.round((Date.UTC(y, m, d) - Date.UTC(y, 0, 1)) / 86400000) + 1;
+
+function todayIST() {
+  const s = new Date().toLocaleDateString("en-CA", { timeZone: TZ_NAME }); // YYYY-MM-DD
+  return parseKey(s);
+}
+
+/* ---------- Festival & holiday data ----------
+   date: "YYYY-MM-DD" when confirmed; null when the date must be taken from a Karnataka Panchanga.
+   To fill a pending date, set its date field — the grid, list and reminders update automatically.
+*/
+const CAT = {
+  religious: { color: "var(--c-religious)", hex: "#E07A1F", en: "Religious", kn: "ಧಾರ್ಮಿಕ" },
+  harvest:   { color: "var(--c-harvest)",   hex: "#4E8A3A", en: "Harvest",   kn: "ಸುಗ್ಗಿ" },
+  state:     { color: "var(--c-state)",     hex: "#B3261E", en: "State",     kn: "ರಾಜ್ಯ" },
+  national:  { color: "var(--c-national)",  hex: "#1F5F8B", en: "National",  kn: "ರಾಷ್ಟ್ರೀಯ" },
+  christian: { color: "var(--c-christian)", hex: "#7B4FA0", en: "Christian", kn: "ಕ್ರೈಸ್ತ" }
+};
+
+const FESTIVALS = [
+  { id:"sankranti", kn:"ಮಕರ ಸಂಕ್ರಾಂತಿ", en:"Makara Sankranti", date:null, cat:"harvest", govt:false,
+    desc:"Sun's transit into Makara rashi, marking the start of uttarayana and the harvest season.",
+    sig:"Celebrated as a festival of new harvest, gratitude to the Sun, and sharing of sesame and jaggery.",
+    cel:"Ellu-bella (sesame-jaggery) exchange, kite flying, cattle decoration, and kolam at homes." },
+  { id:"shivaratri", kn:"ಮಹಾ ಶಿವರಾತ್ರಿ", en:"Maha Shivaratri", date:null, cat:"religious", govt:true,
+    desc:"Night dedicated to Lord Shiva, observed with fasting and an all-night vigil.",
+    sig:"Honours Shiva's cosmic dance and the union of Shiva and Parvati; a key Shaiva festival in Karnataka.",
+    cel:"Fasting, jagarane (night vigil), Shiva abhisheka at temples, and visits to Shiva temples across the state." },
+  { id:"holi", kn:"ಹೋಳಿ", en:"Holi", date:null, cat:"religious", govt:false,
+    desc:"Festival of colours marking the victory of good over evil and the arrival of spring.",
+    sig:"Recalls the story of Holika and Prahlada; celebrates renewal, friendship and forgiveness.",
+    cel:"Holika Dahan bonfire the night before, followed by playing with coloured powder and water." },
+  { id:"ugadi", kn:"ಯುಗಾದಿ", en:"Ugadi", date:null, cat:"religious", govt:true,
+    desc:"Kannada New Year's Day, the first day of Chaitra month in the lunisolar calendar.",
+    sig:"Marks the beginning of the new year; the ritual 'Ugadi Pachadi' blends six tastes representing life's experiences.",
+    cel:"Oil bath at dawn, Ugadi pachadi, new clothes, temple visits, and Panchanga shravana (reading of the year's forecast)." },
+  { id:"ramanavami", kn:"ಶ್ರೀ ರಾಮ ನವಮಿ", en:"Sri Rama Navami", date:null, cat:"religious", govt:true,
+    desc:"Birthday of Lord Rama, the seventh avatar of Vishnu, on Chaitra Shukla Navami.",
+    sig:"Celebrates dharma, righteousness and the ideal of Maryada Purushottama.",
+    cel:"Bhajans, Ramayana readings, Panakam and kosambari offerings, and temple processions." },
+  { id:"basava", kn:"ಬಸವ ಜಯಂತಿ", en:"Basava Jayanti", date:null, cat:"state", govt:true,
+    desc:"Birth anniversary of Basavanna, 12th-century social reformer and founder of the Lingayat movement.",
+    sig:"Honours Basavanna's vachanas, his message of equality, labour dignity, and the abolition of caste discrimination.",
+    cel:"Vachana recitations, cultural programmes, processions and community meals at Basava mutts across Karnataka." },
+  { id:"akshaya", kn:"ಅಕ್ಷಯ ತೃತೀಯ", en:"Akshaya Tritiya", date:null, cat:"religious", govt:false,
+    desc:"Auspicious third day of the bright half of Vaishakha, considered to bring lasting prosperity.",
+    sig:"Believed to be the day of Parashurama's birth and an ideal day to begin new ventures.",
+    cel:"Charity (daana), buying gold or silver, and worship of Lakshmi and Vishnu." },
+  { id:"varalakshmi", kn:"ವರಲಕ್ಷ್ಮಿ ವ್ರತ", en:"Varalakshmi Vrata", date:null, cat:"religious", govt:false,
+    desc:"Vrata observed by married women on the Friday before Shravana Purnima, honouring Goddess Lakshmi.",
+    sig:"Prayer for the well-being, prosperity and marital happiness of the family.",
+    cel:"Decorated kalash with Lakshmi mask, sacred thread (dora), sweets and offerings of tambittu and kadubu." },
+  { id:"rakshabandhan", kn:"ರಕ್ಷಾ ಬಂಧನ", en:"Raksha Bandhan", date:null, cat:"religious", govt:false,
+    desc:"Festival celebrating the bond between brothers and sisters, on Shravana Purnima.",
+    sig:"Sisters tie a protective thread (rakhi) on brothers' wrists, who pledge to protect them.",
+    cel:"Rakhi ceremony, aarti, sweets exchange and family gatherings." },
+  { id:"janmashtami", kn:"ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿ", en:"Krishna Janmashtami", date:null, cat:"religious", govt:true,
+    desc:"Birth of Lord Krishna at midnight on Bhadrapada Krishna Ashtami.",
+    sig:"Celebrates the victory of truth and the divine teachings of the Bhagavad Gita.",
+    cel:"Night-long bhajans, decorated cradles, dahi-handi, Krishna vesha for children, and sweets like chakli and kodubale." },
+  { id:"ganesha", kn:"ಗಣೇಶ ಚತುರ್ಥಿ", en:"Ganesh Chaturthi", date:null, cat:"religious", govt:true,
+    desc:"Festival honouring Lord Ganesha, remover of obstacles, on Bhadrapada Shukla Chaturthi.",
+    sig:"Community worship of Ganesha as a symbol of wisdom and new beginnings.",
+    cel:"Installation of clay idols, modak and kadubu offerings, and immersion (visarjana) after 1, 3, 5, 7 or 9 days." },
+  { id:"dasara", kn:"ಮೈಸೂರು ದಸರಾ", en:"Mysuru Dasara", date:null, cat:"state", govt:true,
+    desc:"Ten-day royal festival of Mysuru celebrating the victory of Goddess Chamundeshwari over Mahishasura.",
+    sig:"A cultural landmark of Karnataka, showcasing music, dance, art and the grand Jamboo Savari.",
+    cel:"Illuminated Mysuru Palace, cultural programmes, Jamboo Savari procession, and torchlight parade." },
+  { id:"ayudhapuja", kn:"ಆಯುಧ ಪೂಜೆ", en:"Ayudha Puja", date:null, cat:"religious", govt:true,
+    desc:"Worship of tools, vehicles and implements on the ninth day of Navaratri.",
+    sig:"Expresses gratitude to tools of livelihood and the divine power behind work.",
+    cel:"Cleaning and decorating vehicles, machines and tools; offering flowers and kumkum; reverent worship of Saraswati and weapons." },
+  { id:"vijayadashami", kn:"ವಿಜಯದಶಮಿ", en:"Vijayadashami", date:null, cat:"religious", govt:true,
+    desc:"Tenth day of Navaratri celebrating the victory of good over evil.",
+    sig:"Auspicious day for beginning new learning, ventures and purchases; commemorates Rama's victory over Ravana.",
+    cel:"Aksharabhyasa for children, Banni tree worship, sharing of leaves (bangara), and jamboo savari." },
+  { id:"deepavali", kn:"ದೀಪಾವಳಿ", en:"Deepavali", date:null, cat:"religious", govt:true,
+    desc:"Festival of lights symbolising the triumph of light over darkness, knowledge over ignorance.",
+    sig:"Celebrates Narakasura's defeat and the return of Lord Rama; a festival of family and prosperity.",
+    cel:"Oil bath at dawn, fireworks, lamps (deepas), rangoli, new clothes and sweets exchange." },
+  { id:"rajyotsava", kn:"ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ", en:"Kannada Rajyotsava", date:"2027-11-01", cat:"state", govt:true,
+    desc:"Celebrated on 1 November to mark the formation of Karnataka State in 1956.",
+    sig:"Honours Kannada language, literature, culture and the unity of Kannada-speaking regions.",
+    cel:"Flag hoisting at Vidhana Soudha and district headquarters, cultural parades, Kannada literary events, and singing of Jaya Bharata Jananiya Tanujate." },
+  { id:"kanakadasa", kn:"ಕನಕದಾಸ ಜಯಂತಿ", en:"Kanakadasa Jayanti", date:null, cat:"state", govt:true,
+    desc:"Birth anniversary of Kanaka Dasa, 16th-century saint-poet of the Haridasa tradition.",
+    sig:"Honours his devotional kirtanes and his message of social equality and devotion to Krishna at Udupi.",
+    cel:"Kirtan and bhajan programmes, lectures on Dasa literature and community celebrations." },
+  { id:"ambedkar", kn:"ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿ", en:"Dr. B. R. Ambedkar Jayanti", date:"2027-04-14", cat:"national", govt:true,
+    desc:"Birth anniversary of Dr. B. R. Ambedkar, architect of the Indian Constitution.",
+    sig:"Honours his contributions to social justice, equality and constitutional values.",
+    cel:"Floral tributes, public meetings, and reading of the Constitution's Preamble in schools and offices." },
+  { id:"republic", kn:"ಗಣರಾಜ್ಯೋತ್ಸವ", en:"Republic Day", date:"2027-01-26", cat:"national", govt:true,
+    desc:"Anniversary of the Constitution of India coming into force on 26 January 1950.",
+    sig:"Marks India's transition to a republic and the democratic values enshrined in its Constitution.",
+    cel:"Flag hoisting, parades at Rajpath (Delhi) and district centres, cultural tableaux and awards." },
+  { id:"independence", kn:"ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆ", en:"Independence Day", date:"2027-08-15", cat:"national", govt:true,
+    desc:"Commemorates India's independence from British rule on 15 August 1947.",
+    sig:"Honours freedom fighters, including Karnataka's own, and the nation's journey to self-rule.",
+    cel:"Flag hoisting, march-past, sweets distribution, and cultural events in schools and offices." },
+  { id:"gandhi", kn:"ಗಾಂಧಿ ಜಯಂತಿ", en:"Gandhi Jayanti", date:"2027-10-02", cat:"national", govt:true,
+    desc:"Birth anniversary of Mahatma Gandhi, the father of the nation.",
+    sig:"Commemorates his philosophy of non-violence (ahimsa) and truth (satya).",
+    cel:"Prayer meetings, khadi promotion, tributes at Raj Ghat and schools' programmes on non-violence." },
+  { id:"christmas", kn:"ಕ್ರಿಸ್‌ಮಸ್", en:"Christmas", date:"2027-12-25", cat:"christian", govt:true,
+    desc:"Christian festival celebrating the birth of Jesus Christ.",
+    sig:"A festival of love, peace and goodwill, observed widely across Karnataka.",
+    cel:"Midnight mass, carol singing, decorated churches and homes, star lanterns and festive meals." }
+];
+
+const HOLIDAY_EXTRA = []; // Add state holidays here once officially notified: { date, kn, en, type }
+
+/* ---------- Derived maps ---------- */
+const byDate = {};
+FESTIVALS.forEach(f => { if (f.date) (byDate[f.date] ||= []).push(f); });
+const isHoliday = k => (byDate[k] || []).some(f => f.govt);
+
+/* ---------- Sunrise / sunset (NOAA approximation) ---------- */
+function sunTimes(y, m, d) {
+  const N = dayOfYear(y, m, d);
+  const g = 2 * Math.PI / 365 * (N - 1);
+  const eq = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g)
+           - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g));
+  const dec = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g)
+            - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g)
+            - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+  const lat = LOC.lat * Math.PI / 180;
+  const zen = 90.833 * Math.PI / 180;
+  const cosH = Math.cos(zen) / (Math.cos(lat) * Math.cos(dec)) - Math.tan(lat) * Math.tan(dec);
+  const H = Math.acos(Math.max(-1, Math.min(1, cosH))) * 180 / Math.PI;
+  const rise = 720 - 4 * (LOC.lon + H) - eq + LOC.tz * 60;
+  const set  = 720 - 4 * (LOC.lon - H) - eq + LOC.tz * 60;
+  return { rise, set };
+}
+
+function fmtClock(min) {
+  min = ((min % 1440) + 1440) % 1440;
+  let h = Math.floor(min / 60), mi = Math.round(min % 60);
+  if (mi === 60) { h = (h + 1) % 24; mi = 0; }
+  const period = h < 12 ? "ಬೆ." : "ಸಂ.";
+  let h12 = h % 12; if (h12 === 0) h12 = 12;
+  return `${period} ${kn(h12)}:${kn(pad(mi))}`;
+}
+function fmtRange(a, b) { return `${fmtClock(a)} – ${fmtClock(b)}`; }
+
+/* Inauspicious periods: the daytime is split into 8 equal parts.
+   Slot number (1–8) per weekday is the standard Vedic table. */
+const RAHU_SLOT    = [8, 2, 7, 5, 6, 4, 3];
+const YAMAGANDA    = [5, 4, 3, 2, 1, 7, 6];
+const GULIKA_SLOT  = [7, 6, 5, 4, 3, 2, 1];
+
+function slotRange(rise, set, slot) {
+  const seg = (set - rise) / 8;
+  return [rise + (slot - 1) * seg, rise + slot * seg];
+}
+
+/* Optional panchanga values. Fill from a Karnataka Panchanga, keyed by YYYY-MM-DD.
+   Example: "2027-01-14": { tithi:"…", nakshatra:"…", yoga:"…", karana:"…" } */
+const PANCHANGA_DATA = {};
+
+/* ---------- Language ---------- */
+const UI = {
+  kn: {
+    siteName:"ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್", navHome:"ಮುಖಪುಟ", navMonthly:"ಮಾಸಿಕ", navYearly:"ವಾರ್ಷಿಕ",
+    navFestivals:"ಹಬ್ಬಗಳು", navPanchanga:"ಪಂಚಾಂಗ", navHolidays:"ರಜೆಗಳು", navAbout:"ನಮ್ಮ ಬಗ್ಗೆ",
+    btnToday:"ಇಂದಿಗೆ ಹಿಂತಿರುಗಿ", btnPrint:"ಮುದ್ರಿಸಿ", btnPdf:"PDF ಆಗಿ ಉಳಿಸಿ", btnShare:"ಹಂಚಿಕೊಳ್ಳಿ",
+    todayLabel:"ಇಂದು", nextFestival:"ಮುಂದಿನ ಹಬ್ಬ", myReminders:"ನನ್ನ ಜ್ಞಾಪನೆಗಳು",
+    heroTitle:"ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್", heroText:"ಕರ್ನಾಟಕದ ಹಬ್ಬಗಳು, ರಜೆಗಳು, ದೈನಂದಿನ ಪಂಚಾಂಗ ಮತ್ತು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ನೆನಪಿನ ಪಟ್ಟಿ, ಎಲ್ಲವೂ ಒಂದೇ ಕಡೆ.",
+    qMonthly:"ಮಾಸಿಕ ಕ್ಯಾಲೆಂಡರ್", qMonthlyS:"ತಿಂಗಳ ವೀಕ್ಷಣೆ", qYearly:"ವಾರ್ಷಿಕ ಕ್ಯಾಲೆಂಡರ್", qYearlyS:"ಇಡೀ ವರ್ಷ ಒಂದೇ ನೋಟದಲ್ಲಿ",
+    qFest:"ಹಬ್ಬಗಳ ಪಟ್ಟಿ", qFestS:"ವಿವರಗಳು ಮತ್ತು ಹುಡುಕಾಟ", qPan:"ದೈನಂದಿನ ಪಂಚಾಂಗ", qPanS:"ರಾಹು ಕಾಲ, ಯಮಗಂಡ, ಗುಳಿಕ",
+    qHol:"ಸರ್ಕಾರಿ ರಜೆಗಳು", qHolS:"ರಾಷ್ಟ್ರೀಯ ಮತ್ತು ರಾಜ್ಯ",
+    catReligious:"ಧಾರ್ಮಿಕ", catHarvest:"ಸುಗ್ಗಿ", catState:"ರಾಜ್ಯ", catNational:"ರಾಷ್ಟ್ರೀಯ", catChristian:"ಕ್ರೈಸ್ತ",
+    yearTitle:"೨೦೨೭ ವಾರ್ಷಿಕ ಕ್ಯಾಲೆಂಡರ್", yearSub:"ತಿಂಗಳ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ ವಿವರವಾದ ವೀಕ್ಷಣೆ ನೋಡಿ.",
+    festTitle:"ಕರ್ನಾಟಕ ಮತ್ತು ಭಾರತೀಯ ಹಬ್ಬಗಳು", festSub:"೨೦೨೭ರ ಹಬ್ಬಗಳ ವಿವರ, ಸಾಂಸ್ಕೃತಿಕ ಮಹತ್ವ ಮತ್ತು ಆಚರಣೆ.",
+    festAll:"ಎಲ್ಲಾ", festPending:"ದಿನಾಂಕ ಬಾಕಿ", festNotice:"ಚಂದ್ರಮಾನ ಆಧಾರಿತ ಹಬ್ಬಗಳ ದಿನಾಂಕಗಳನ್ನು ಕರ್ನಾಟಕ ಪಂಚಾಂಗದಿಂದ ದೃಢೀಕರಿಸಿದ ನಂತರ ಪ್ರದರ್ಶಿಸಲಾಗುತ್ತದೆ. ದಿನಾಂಕ ಬಾಕಿ ಇರುವ ಹಬ್ಬಗಳನ್ನು ಸ್ಥಳದಲ್ಲಿ ನೋಡಬಹುದು.",
+    panTitle:"ದೈನಂದಿನ ಪಂಚಾಂಗ", chooseDate:"ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ", prevDay:"ಹಿಂದಿನ ದಿನ", nextDay:"ಮುಂದಿನ ದಿನ",
+    panNotice:"ಸೂರ್ಯೋದಯ/ಸೂರ್ಯಾಸ್ತ ಸಮಯ ಮತ್ತು ರಾಹು/ಯಮಗಂಡ/ಗುಳಿಕ ಕಾಲಗಳನ್ನು ಬೆಂಗಳೂರಿನ ಅಕ್ಷಾಂಶ/ರೇಖಾಂಶದಿಂದ ಲೆಕ್ಕಹಾಕಲಾಗಿದೆ (ಅಂದಾಜು ±೧–೨ ನಿಮಿಷ). ತಿಥಿ, ನಕ್ಷತ್ರ, ಯೋಗ, ಕರಣ ಮೌಲ್ಯಗಳನ್ನು ಕರ್ನಾಟಕ ಪಂಚಾಂಗದಿಂದ ಸೇರಿಸಬೇಕು.",
+    holTitle:"೨೦೨೭ ಸರ್ಕಾರಿ ರಜಾ ದಿನಗಳು", holSub:"ರಾಷ್ಟ್ರೀಯ ಮತ್ತು ರಾಜ್ಯ ರಜಾ ದಿನಗಳ ಪಟ್ಟಿ.",
+    holNotice:"ಈ ಪಟ್ಟಿಯಲ್ಲಿ ಸ್ಥಿರ ದಿನಾಂಕದ ರಜೆಗಳು ಮಾತ್ರ ಇವೆ. ಚಂದ್ರಮಾನ ಆಧಾರಿತ ರಾಜ್ಯ ರಜೆಗಳನ್ನು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಅಧಿಸೂಚನೆ ಬಂದ ನಂತರ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
+    thDate:"ದಿನಾಂಕ", thWeekday:"ವಾರ", thName:"ರಜೆ", thType:"ವಿಧ",
+    typeNational:"ರಾಷ್ಟ್ರೀಯ", typeState:"ರಾಜ್ಯ", typeChristian:"ಕ್ರೈಸ್ತ",
+    aboutTitle:"ನಮ್ಮ ಬಗ್ಗೆ", aboutFeat:"ಸೌಲಭ್ಯಗಳು", aboutNote:"ಗಮನಿಸಿ",
+    about1:"ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ ಕರ್ನಾಟಕದ ಜನರಿಗಾಗಿ ರೂಪಿಸಲಾದ ೨೦೨೭ರ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ ತಾಣ. ದಿನಾಂಕ, ವಾರ, ಹಬ್ಬ, ರಜೆ ಮತ್ತು ಪಂಚಾಂಗ ಮಾಹಿತಿಯನ್ನು ಒಂದೇ ಕಡೆ ನೀಡುವುದು ಇದರ ಉದ್ದೇಶ.",
+    about2:"ದಿನಾಂಕ ಲೆಕ್ಕಾಚಾರ, ವಾರದ ದಿನಗಳು ಮತ್ತು ಸೂರ್ಯೋದಯ/ಸೂರ್ಯಾಸ್ತ ಸಮಯಗಳನ್ನು ಸ್ಥಳೀಯ ಭೌಗೋಳಿಕ ಮಾಹಿತಿಯಿಂದ ನೇರವಾಗಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ. ಚಂದ್ರಮಾನ ಆಧಾರಿತ ಹಬ್ಬಗಳ ದಿನಾಂಕಗಳು ಕರ್ನಾಟಕ ಪಂಚಾಂಗ ಅಧಿಕೃತಗೊಳಿಸಿದ ನಂತರ ಮಾತ್ರ ಪ್ರಕಟವಾಗುತ್ತವೆ.",
+    about3:"ಹಬ್ಬ ಆಚರಣೆ ಸ್ಥಳ, ಪಂಥ ಮತ್ತು ಕುಟುಂಬ ಸಂಪ್ರದಾಯಗಳ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅಧಿಕೃತ ದಿನಾಂಕಕ್ಕಾಗಿ ಸ್ಥಳೀಯ ಪಂಚಾಂಗ ಅಥವಾ ಸರ್ಕಾರಿ ಅಧಿಸೂಚನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    remindTitle:"ಜ್ಞಾಪನೆ ಸೇರಿಸಿ", remindPh:"ಜ್ಞಾಪನೆ ಬರೆಯಿರಿ…", remindAdd:"ಸೇರಿಸಿ", remindNone:"ಈ ದಿನಕ್ಕೆ ಜ್ಞಾಪನೆ ಇಲ್ಲ.",
+    festsOnDay:"ಈ ದಿನದ ಹಬ್ಬಗಳು", noFestsOnDay:"ಈ ದಿನ ಯಾವುದೇ ಹಬ್ಬವಿಲ್ಲ.",
+    upcoming:"ಮುಂದೆ", none:"ಯಾವುದೂ ಇಲ್ಲ", noRemind:"ಜ್ಞಾಪನೆಗಳು ಇಲ್ಲ",
+    sunrise:"ಸೂರ್ಯೋದಯ", sunset:"ಸೂರ್ಯಾಸ್ತ", daylen:"ದಿನದ ಅವಧಿ",
+    rahu:"ರಾಹು ಕಾಲ", yama:"ಯಮಗಂಡ", gulika:"ಗುಳಿಕ ಕಾಲ",
+    tithi:"ತಿಥಿ", nakshatra:"ನಕ್ಷತ್ರ", yoga:"ಯೋಗ", karana:"ಕರಣ", weekday:"ವಾರ",
+    naData:"ಕರ್ನಾಟಕ ಪಂಚಾಂಗ ದತ್ತಾಂಶ ಸೇರಿಸಬೇಕು", inausp:"ಅಶುಭ ಕಾಲ", neutral:"ತಟಸ್ಥ", good:"ಶುಭ ಕಾಲ",
+    shareDone:"ಮಾಹಿತಿ ನಕಲಿಸಲಾಗಿದೆ", printHint:"ಮುದ್ರಣ ಸಂವಾದದಲ್ಲಿ \"Save as PDF\" ಆಯ್ಕೆಮಾಡಿ",
+    pending:"ದಿನಾಂಕ ಬಾಕಿ", confirmed:"ದೃಢೀಕೃತ", govtHoliday:"ಸರ್ಕಾರಿ ರಜೆ", descLbl:"ಸಂಕ್ಷಿಪ್ತ ವಿವರಣೆ",
+    sigLbl:"ಸಾಂಸ್ಕೃತಿಕ ಮಹತ್ವ", celLbl:"ಆಚರಣೆ", whenLbl:"ದಿನಾಂಕ", close:"ಮುಚ್ಚಿ", pendingNote:"ದಿನಾಂಕವನ್ನು ಕರ್ನಾಟಕ ಪಂಚಾಂಗದಿಂದ ದೃಢೀಕರಿಸಬೇಕು.",
+    weekdayCol:"ವಾರ", today:"ಇಂದು", noDate:"ದಿನಾಂಕ ಬಾಕಿ"
+  },
+  en: {
+    siteName:"Namma Kannada Calendar", navHome:"Home", navMonthly:"Monthly", navYearly:"Yearly",
+    navFestivals:"Festivals", navPanchanga:"Panchanga", navHolidays:"Holidays", navAbout:"About Us",
+    btnToday:"Back to Today", btnPrint:"Print", btnPdf:"Save as PDF", btnShare:"Share",
+    todayLabel:"Today", nextFestival:"Next Festival", myReminders:"My Reminders",
+    heroTitle:"Namma Kannada Calendar", heroText:"Karnataka festivals, holidays, daily Panchanga and your personal reminders — all in one place.",
+    qMonthly:"Monthly Calendar", qMonthlyS:"Month view", qYearly:"Yearly Calendar", qYearlyS:"The whole year at a glance",
+    qFest:"Festival List", qFestS:"Details and search", qPan:"Daily Panchanga", qPanS:"Rahu Kalam, Yamaganda, Gulika",
+    qHol:"Government Holidays", qHolS:"National and state",
+    catReligious:"Religious", catHarvest:"Harvest", catState:"State", catNational:"National", catChristian:"Christian",
+    yearTitle:"2027 Yearly Calendar", yearSub:"Click any month for the detailed view.",
+    festTitle:"Karnataka & Indian Festivals", festSub:"2027 festival details, cultural significance and celebrations.",
+    festAll:"All", festPending:"Date pending", festNotice:"Lunar-calendar festival dates will be shown once confirmed against a Karnataka Panchanga. Festivals with pending dates are listed below.",
+    panTitle:"Daily Panchanga", chooseDate:"Choose a date", prevDay:"Previous day", nextDay:"Next day",
+    panNotice:"Sunrise, sunset and the Rahu, Yamaganda and Gulika periods are calculated for Bengaluru's coordinates (approx. ±1–2 min). Tithi, Nakshatra, Yoga and Karana values must be added from a Karnataka Panchanga.",
+    holTitle:"2027 Government Holidays", holSub:"National and state holiday list.",
+    holNotice:"Only fixed-date holidays are listed. Lunar-based state holidays will be added once the Karnataka government notification is published.",
+    thDate:"Date", thWeekday:"Day", thName:"Holiday", thType:"Type",
+    typeNational:"National", typeState:"State", typeChristian:"Christian",
+    aboutTitle:"About Us", aboutFeat:"Features", aboutNote:"Please note",
+    about1:"Namma Kannada Calendar is a 2027 Kannada calendar made for the people of Karnataka, bringing dates, weekdays, festivals, holidays and Panchanga details together in one place.",
+    about2:"Date arithmetic, weekdays, and sunrise/sunset times are computed directly from geographic data. Lunar-calendar festival dates are published only after they are confirmed against a Karnataka Panchanga.",
+    about3:"Celebrations may vary by region, sect and family tradition. For official dates, please check a local Panchanga or the government notification.",
+    remindTitle:"Add reminder", remindPh:"Write a reminder…", remindAdd:"Add", remindNone:"No reminders for this day.",
+    festsOnDay:"Festivals on this day", noFestsOnDay:"No festival on this day.",
+    upcoming:"Upcoming", none:"None", noRemind:"No reminders yet",
+    sunrise:"Sunrise", sunset:"Sunset", daylen:"Day length",
+    rahu:"Rahu Kalam", yama:"Yamaganda", gulika:"Gulika Kalam",
+    tithi:"Tithi", nakshatra:"Nakshatra", yoga:"Yoga", karana:"Karana", weekday:"Weekday",
+    naData:"Add Karnataka Panchanga data", inausp:"Inauspicious", neutral:"Neutral", good:"Auspicious",
+    shareDone:"Festival info copied", printHint:"In the print dialog choose \"Save as PDF\"",
+    pending:"Date pending", confirmed:"Confirmed", govtHoliday:"Government holiday", descLbl:"Overview",
+    sigLbl:"Cultural significance", celLbl:"Celebration", whenLbl:"Date", close:"Close", pendingNote:"Date to be confirmed against a Karnataka Panchanga.",
+    weekdayCol:"Day", today:"Today", noDate:"Date pending",
+    remindTitle2:""
+  }
+};
+
+let lang = localStorage.getItem("nkc_lang") || "kn";
+const T = k => (UI[lang][k] ?? UI.kn[k] ?? k);
+const wdName = wd => (lang === "kn" ? KN_WEEKDAYS[wd] : EN_WEEKDAYS[wd]);
+const wdShort = wd => (lang === "kn" ? KN_WD_SHORT[wd] : EN_WD_SHORT[wd]);
+const monName = m => (lang === "kn" ? KN_MONTHS[m] : EN_MONTHS[m]);
+const num = n => (lang === "kn" ? kn(n) : String(n));
+const catLabel = c => (lang === "kn" ? CAT[c].kn : CAT[c].en);
+const fmtDateLong = (y, m, d) => {
+  const wd = weekdayOf(y, m, d);
+  return lang === "kn"
+    ? `${kn(d)} ${KN_MONTHS[m]} ${kn(y)}, ${KN_WEEKDAYS[wd]}`
+    : `${EN_WEEKDAYS[wd]}, ${d} ${EN_MONTHS[m]} ${y}`;
+};
+
+function applyLang() {
+  document.documentElement.lang = lang === "kn" ? "kn" : "en";
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.getAttribute("data-i18n");
+    if (UI[lang][k] !== undefined) el.textContent = UI[lang][k];
+  });
+  document.getElementById("langBtn").textContent = lang === "kn" ? "English" : "ಕನ್ನಡ";
+  document.getElementById("festSearch").placeholder = lang === "kn" ? "ಹಬ್ಬ ಹುಡುಕಿ…" : "Search festivals…";
+  localStorage.setItem("nkc_lang", lang);
+  renderAll();
+}
+
+/* ---------- Reminders ---------- */
+const REM_KEY = "nkc_reminders";
+const loadRem = () => { try { return JSON.parse(localStorage.getItem(REM_KEY)) || []; } catch { return []; } };
+const saveRem = arr => localStorage.setItem(REM_KEY, JSON.stringify(arr));
+function addReminder(dateKey, text) {
+  const arr = loadRem();
+  arr.push({ id: Date.now(), date: dateKey, text });
+  saveRem(arr);
+}
+function removeReminder(id) { saveRem(loadRem().filter(r => r.id !== id)); }
+
+/* ---------- State ---------- */
+const state = { page: "home", y: YEAR, m: 0, selected: null, festFilter: "all", festQuery: "", panDate: null };
+
+/* ---------- Toast ---------- */
+let toastT;
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove("show"), 1800);
+}
+
+/* ---------- Routing ---------- */
+function showPage(name) {
+  state.page = name;
+  document.querySelectorAll("section.page").forEach(s => s.classList.toggle("hidden", s.dataset.page !== name));
+  document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("active", a.dataset.page === name));
+  renderAll();
+  window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
+}
+function routeFromHash() {
+  const h = (location.hash || "#home").slice(1);
+  const valid = ["home","monthly","yearly","festivals","panchanga","holidays","about"];
+  showPage(valid.includes(h) ? h : "home");
+}
+
+/* ---------- Home ---------- */
+function renderHome() {
+  const t = todayIST();
+  const isIn2027 = t.y === YEAR;
+  const kDate = fmtDateLong(t.y, t.m, t.d);
+  document.getElementById("homeToday").textContent = num(t.d);
+  document.getElementById("homeTodayMeta").textContent =
+    (lang === "kn" ? `${KN_MONTHS[t.m]} ${kn(t.y)} · ${KN_WEEKDAYS[weekdayOf(t.y,t.m,t.d)]}` : `${EN_MONTHS[t.m]} ${t.y} · ${EN_WEEKDAYS[weekdayOf(t.y,t.m,t.d)]}`);
+  const s = sunTimes(t.y, t.m, t.d);
+  const wd = weekdayOf(t.y, t.m, t.d);
+  const [rs, re] = slotRange(s.rise, s.set, RAHU_SLOT[wd]);
+  document.getElementById("homeKv").innerHTML = `
+    <div>${T("sunrise")}</div><div>${fmtClock(s.rise)}</div>
+    <div>${T("sunset")}</div><div>${fmtClock(s.set)}</div>
+    <div>${T("rahu")}</div><div>${fmtRange(rs, re)}</div>
+    <div>${lang === "kn" ? "ಗ್ರೆಗೋರಿಯನ್" : "Gregorian"}</div><div>${kDate}</div>`;
+  if (!isIn2027) {
+    document.getElementById("homeTodayMeta").textContent += lang === "kn" ? " · ೨೦೨೭ರ ಹೊರಗೆ" : " · outside 2027";
+  }
+
+  // Next festival (within 2027, date known)
+  const ref = isIn2027 ? t : { y: YEAR, m: 0, d: 1 };
+  const refKey = keyOf(ref.y, ref.m, ref.d);
+  const next = FESTIVALS.filter(f => f.date && f.date >= refKey).sort((a, b) => a.date.localeCompare(b.date))[0];
+  const nf = document.getElementById("nextFest");
+  if (next) {
+    const p = parseKey(next.date);
+    const days = Math.round((Date.UTC(p.y, p.m, p.d) - Date.UTC(ref.y, ref.m, ref.d)) / 86400000);
+    nf.innerHTML = `
+      <div class="countdown">${lang === "kn" ? kn(days) + " ದಿನ" : days + " days"}</div>
+      <div style="font-family:'Noto Serif Kannada',serif;font-size:20px;color:var(--maroon-deep);font-weight:700;margin-top:6px">${next.kn}</div>
+      <div style="color:var(--muted)">${lang === "kn" ? next.en : next.kn} · ${fmtDateLong(p.y, p.m, p.d)}</div>
+      <div class="btn-row" style="margin-top:10px"><button class="btn small" data-open-fest="${next.id}">${lang==="kn"?"ವಿವರ":"Details"}</button></div>`;
+  } else {
+    nf.innerHTML = `<div class="empty">${T("none")}</div>`;
+  }
+
+  // Reminders upcoming
+  const ul = document.getElementById("homeReminders");
+  const rem = loadRem().sort((a, b) => a.date.localeCompare(b.date)).filter(r => r.date >= refKey).slice(0, 5);
+  ul.innerHTML = rem.length
+    ? rem.map(r => {
+        const p = parseKey(r.date);
+        return `<li><span>${escapeHTML(r.text)}</span><span style="color:var(--muted);white-space:nowrap">${num(p.d)} ${monName(p.m).slice(0,3)}</span></li>`;
+      }).join("")
+    : `<li class="empty" style="background:none;border:none">${T("noRemind")}</li>`;
+}
+
+/* ---------- Monthly ---------- */
+function renderMonth() {
+  const { y, m } = state;
+  const t = todayIST();
+  document.getElementById("monthTitle").innerHTML =
+    `${monName(m)} ${num(y)}<small>${EN_MONTHS[m]} ${y}</small>`;
+
+  const grid = document.getElementById("monthGrid");
+  let html = "";
+  for (let i = 0; i < 7; i++) {
+    const wd = i;
+    html += `<div class="wd ${wd === 0 ? "sun" : ""}">${wdShort(i)}</div>`;
+  }
+  const first = weekdayOf(y, m, 1);
+  for (let i = 0; i < first; i++) html += `<div class="day blank"></div>`;
+  const dim = daysInMonth(y, m);
+  for (let d = 1; d <= dim; d++) {
+    const k = keyOf(y, m, d);
+    const wd = weekdayOf(y, m, d);
+    const fests = byDate[k] || [];
+    const isToday = t.y === y && t.m === m && t.d === d;
+    const isSel = state.selected === k;
+    const hasRem = loadRem().some(r => r.date === k);
+    const holiday = fests.some(f => f.govt);
+    const classes = ["day", wd === 0 ? "sun" : "", isToday ? "today" : "", isSel ? "selected" : "", holiday ? "holiday" : ""].join(" ");
+    html += `<button class="${classes}" data-date="${k}" aria-label="${k}">
+      <span class="num">${num(d)}</span>
+      <span class="evs">${fests.map(f => `<i style="background:${CAT[f.cat].hex}"></i>`).join("")}${hasRem ? `<i style="background:var(--gold)"></i>` : ""}</span>
+      ${fests.length ? `<span class="tag">${lang === "kn" ? fests[0].kn : fests[0].en}</span>` : ""}
+    </button>`;
+  }
+  grid.innerHTML = html;
+  renderSide();
+}
+
+function renderSide() {
+  const side = document.getElementById("sidePanel");
+  const k = state.selected;
+  if (!k) {
+    side.innerHTML = `<div class="empty">${lang === "kn" ? "ವಿವರ ನೋಡಲು ಯಾವುದಾದರೂ ದಿನದ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ." : "Click any date to see its details."}</div>`;
+    return;
+  }
+  const p = parseKey(k);
+  const wd = weekdayOf(p.y, p.m, p.d);
+  const s = sunTimes(p.y, p.m, p.d);
+  const [rs, re] = slotRange(s.rise, s.set, RAHU_SLOT[wd]);
+  const [ys, ye] = slotRange(s.rise, s.set, YAMAGANDA[wd]);
+  const [gs, ge] = slotRange(s.rise, s.set, GULIKA_SLOT[wd]);
+  const fests = byDate[k] || [];
+  const rems = loadRem().filter(r => r.date === k);
+  const pd = PANCHANGA_DATA[k];
+  side.innerHTML = `
+    <h3>${fmtDateLong(p.y, p.m, p.d)}</h3>
+    <div class="sub">${T("sunrise")}: ${fmtClock(s.rise)} · ${T("sunset")}: ${fmtClock(s.set)}</div>
+    <div class="kv" style="margin-top:0">
+      <div>${T("rahu")}</div><div>${fmtRange(rs, re)}</div>
+      <div>${T("yama")}</div><div>${fmtRange(ys, ye)}</div>
+      <div>${T("gulika")}</div><div>${fmtRange(gs, ge)}</div>
+    </div>
+    <h4 style="margin-top:16px;font-family:'Noto Serif Kannada',serif;color:var(--maroon)">${T("festsOnDay")}</h4>
+    ${fests.length
+      ? `<ul class="list" style="margin-top:6px">${fests.map(f => `
+          <li style="cursor:pointer;align-items:center" data-open-fest="${f.id}">
+            <span><i class="dot" style="background:${CAT[f.cat].hex}"></i><b>${f.kn}</b><br><small style="color:var(--muted)">${f.en}</small></span>
+            <span class="pill" style="background:${CAT[f.cat].hex}">${catLabel(f.cat)}</span>
+          </li>`).join("")}</ul>`
+      : `<div class="empty">${T("noFestsOnDay")}</div>`}
+    ${pd ? `<div class="kv"><div>${T("tithi")}</div><div>${pd.tithi||"—"}</div><div>${T("nakshatra")}</div><div>${pd.nakshatra||"—"}</div><div>${T("yoga")}</div><div>${pd.yoga||"—"}</div><div>${T("karana")}</div><div>${pd.karana||"—"}</div></div>` : ""}
+    <form id="remForm">
+      <label style="font-weight:700;color:var(--maroon);font-family:'Noto Serif Kannada',serif">${T("remindTitle")}</label>
+      <input type="text" id="remText" placeholder="${T("remindPh")}" maxlength="120">
+      <button class="btn small" type="submit">${T("remindAdd")}</button>
+    </form>
+    <div style="margin-top:12px">
+      ${rems.length ? rems.map(r => `<div class="reminder-item"><span>${escapeHTML(r.text)}</span><button data-del="${r.id}" aria-label="delete">×</button></div>`).join("") : `<div class="empty">${T("remindNone")}</div>`}
+    </div>`;
+  document.getElementById("remForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const v = document.getElementById("remText").value.trim();
+    if (!v) return;
+    addReminder(k, v); toast(lang === "kn" ? "ಜ್ಞಾಪನೆ ಸೇರಿಸಲಾಗಿದೆ" : "Reminder added");
+    renderMonth(); renderHome();
+  });
+}
+
+function setMonth(y, m) {
+  if (m < 0) { m = 11; y--; }
+  if (m > 11) { m = 0; y++; }
+  state.y = y; state.m = m;
+  renderMonth();
+}
+
+/* ---------- Yearly ---------- */
+function renderYear() {
+  const t = todayIST();
+  const wrap = document.getElementById("yearGrid");
+  let out = "";
+  for (let m = 0; m < 12; m++) {
+    let cells = "";
+    ["ಭಾ","ಸೋ","ಮಂ","ಬು","ಗು","ಶು","ಶ"].forEach((h, i) => cells += `<span class="h ${i===0?"sun":""}">${lang==="kn"?h:EN_WD_SHORT[i][0]}</span>`);
+    const first = weekdayOf(YEAR, m, 1);
+    for (let i = 0; i < first; i++) cells += `<span class="e">0</span>`;
+    const dim = daysInMonth(YEAR, m);
+    for (let d = 1; d <= dim; d++) {
+      const k = keyOf(YEAR, m, d);
+      const wd = weekdayOf(YEAR, m, d);
+      const isT = t.y === YEAR && t.m === m && t.d === d;
+      const cls = [wd === 0 ? "sun" : "", isT ? "t" : "", byDate[k] ? "f" : ""].join(" ");
+      cells += `<span class="${cls}">${num(d)}</span>`;
+    }
+    out += `<div class="mini" data-goto-month="${m}" role="button" tabindex="0">
+      <h3>${monName(m)} ${num(YEAR)}</h3>
+      <div class="mgrid">${cells}</div>
+    </div>`;
+  }
+  wrap.innerHTML = out;
+}
+
+/* ---------- Festivals ---------- */
+function renderFestivals() {
+  const notice = document.getElementById("festNotice");
+  notice.textContent = T("festNotice");
+  const legend = document.getElementById("festLegend");
+  legend.innerHTML = Object.keys(CAT).map(c => `<span><i class="dot" style="background:${CAT[c].hex}"></i>${catLabel(c)}</span>`).join("");
+
+  const chips = document.getElementById("festChips");
+  const keys = ["all", ...Object.keys(CAT), "pending"];
+  chips.innerHTML = keys.map(k => {
+    const label = k === "all" ? T("festAll") : k === "pending" ? T("festPending") : catLabel(k);
+    return `<button class="chip ${state.festFilter === k ? "on" : ""}" data-chip="${k}">${label}</button>`;
+  }).join("");
+
+  const q = state.festQuery.trim().toLowerCase();
+  const list = FESTIVALS.filter(f => {
+    if (state.festFilter === "pending") { if (f.date) return false; }
+    else if (state.festFilter !== "all" && f.cat !== state.festFilter) return false;
+    if (!q) return true;
+    return [f.kn, f.en, f.desc, f.sig].join(" ").toLowerCase().includes(q);
+  }).sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
+
+  document.getElementById("festGrid").innerHTML = list.length ? list.map(f => {
+    const c = CAT[f.cat].hex;
+    const dateTxt = f.date
+      ? fmtDateLong(...Object.values(parseKey(f.date)))
+      : `<span class="pill pending">${T("pending")}</span>`;
+    return `<article class="fest" data-open-fest="${f.id}" tabindex="0">
+      <div class="fest-band" style="background:${c}"></div>
+      <div class="fest-body">
+        <div class="fest-kn">${f.kn}</div>
+        <div class="fest-en">${f.en}</div>
+        <div class="fest-date">${f.date ? dateTxt : dateTxt}</div>
+        <div class="btn-row" style="margin-top:4px">
+          <span class="pill" style="background:${c}">${catLabel(f.cat)}</span>
+          ${f.govt ? `<span class="pill" style="background:var(--maroon)">${T("govtHoliday")}</span>` : ""}
+        </div>
+        <div class="fest-actions">
+          <button class="btn small ghost" data-open-fest="${f.id}">${lang==="kn"?"ವಿವರ ನೋಡಿ":"View details"}</button>
+          <button class="btn small ghost" data-share-fest="${f.id}">${T("btnShare")}</button>
+        </div>
+      </div>
+    </article>`;
+  }).join("") : `<div class="empty">${lang==="kn"?"ಯಾವುದೇ ಹಬ್ಬ ಸಿಗಲಿಲ್ಲ.":"No festival found."}</div>`;
+}
+
+function festDateStr(f) {
+  if (!f.date) return T("noDate");
+  const p = parseKey(f.date);
+  return fmtDateLong(p.y, p.m, p.d);
+}
+
+function openFest(id) {
+  const f = FESTIVALS.find(x => x.id === id);
+  if (!f) return;
+  const c = CAT[f.cat].hex;
+  const inner = document.getElementById("modalInner");
+  inner.innerHTML = `
+    <div class="modal-head" style="background:linear-gradient(90deg,${c}22,transparent)">
+      <button class="modal-x" aria-label="${T("close")}" data-close>×</button>
+      <div class="pill" style="background:${c};margin-bottom:8px">${catLabel(f.cat)}${f.govt?" · "+T("govtHoliday"):""}</div>
+      <h2>${f.kn}</h2>
+      <div class="en">${f.en}</div>
+    </div>
+    <div class="modal-body">
+      <div><h4>${T("whenLbl")}</h4><p><b>${festDateStr(f)}</b>${f.date ? "" : `<br><small style="color:var(--muted)">${T("pendingNote")}</small>`}</p></div>
+      <div><h4>${T("descLbl")}</h4><p>${f.desc}</p></div>
+      <div><h4>${T("sigLbl")}</h4><p>${f.sig}</p></div>
+      <div><h4>${T("celLbl")}</h4><p>${f.cel}</p></div>
+      <div class="btn-row" style="margin-top:4px">
+        ${f.date ? `<button class="btn small" data-go-date="${f.date}">${lang==="kn"?"ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ತೋರಿಸಿ":"Show in calendar"}</button>` : ""}
+        <button class="btn small maroon" data-share-fest="${f.id}">${T("btnShare")}</button>
+        <button class="btn small ghost" data-close>${T("close")}</button>
+      </div>
+    </div>`;
+  document.getElementById("modal").classList.remove("hidden");
+}
+function closeModal() { document.getElementById("modal").classList.add("hidden"); }
+
+function shareFest(id) {
+  const f = FESTIVALS.find(x => x.id === id);
+  if (!f) return;
+  const text = `${f.kn} (${f.en}) — ${f.date ? festDateStr(f) : T("noDate")}\n${f.desc}\n— ನಮ್ಮ ಕನ್ನಡ ಕ್ಯಾಲೆಂಡರ್ ೨೦೨೭`;
+  if (navigator.share) {
+    navigator.share({ title: f.en, text }).catch(() => {});
+  } else if (navigator.clipboard) {
+    navigator.clipboard.writeText(text).then(() => toast(T("shareDone"))).catch(() => toast(text.slice(0, 60)));
+  } else {
+    toast(T("shareDone"));
+  }
+}
+
+/* ---------- Panchanga ---------- */
+function renderPanchanga() {
+  const t = todayIST();
+  const input = document.getElementById("panDate");
+  if (!state.panDate) state.panDate = t.y === YEAR ? keyOf(t.y, t.m, t.d) : `${YEAR}-01-01`;
+  input.value = state.panDate;
+  const p = parseKey(state.panDate);
+  const wd = weekdayOf(p.y, p.m, p.d);
+  const s = sunTimes(p.y, p.m, p.d);
+  const seg = (s.set - s.rise) / 8;
+  const [rs, re] = slotRange(s.rise, s.set, RAHU_SLOT[wd]);
+  const [ys, ye] = slotRange(s.rise, s.set, YAMAGANDA[wd]);
+  const [gs, ge] = slotRange(s.rise, s.set, GULIKA_SLOT[wd]);
+  const pd = PANCHANGA_DATA[state.panDate] || {};
+  const na = `<span class="val na">${T("naData")}</span>`;
+  const v = x => x ? `<div class="val">${x}</div>` : na;
+  const hrs = Math.floor((s.set - s.rise) / 60), mins = Math.round((s.set - s.rise) % 60);
+  document.getElementById("panGrid").innerHTML = `
+    <div class="pan-box sun"><div class="lbl">${T("weekday")}</div><div class="val">${wdName(wd)}</div><div class="lbl" style="margin-top:6px">${fmtDateLong(p.y,p.m,p.d)}</div></div>
+    <div class="pan-box sun"><div class="lbl">${T("sunrise")}</div><div class="val">${fmtClock(s.rise)}</div></div>
+    <div class="pan-box sun"><div class="lbl">${T("sunset")}</div><div class="val">${fmtClock(s.set)}</div></div>
+    <div class="pan-box sun"><div class="lbl">${T("daylen")}</div><div class="val">${lang==="kn"?kn(hrs)+" ಗಂ "+kn(mins)+" ನಿ":hrs+"h "+mins+"m"}</div></div>
+    <div class="pan-box inauspicious"><div class="lbl">${T("rahu")} · ${T("inausp")}</div><div class="val">${fmtRange(rs,re)}</div></div>
+    <div class="pan-box inauspicious"><div class="lbl">${T("yama")} · ${T("inausp")}</div><div class="val">${fmtRange(ys,ye)}</div></div>
+    <div class="pan-box inauspicious"><div class="lbl">${T("gulika")} · ${T("inausp")}</div><div class="val">${fmtRange(gs,ge)}</div></div>
+    <div class="pan-box neutral"><div class="lbl">${T("tithi")}</div>${v(pd.tithi)}</div>
+    <div class="pan-box neutral"><div class="lbl">${T("nakshatra")}</div>${v(pd.nakshatra)}</div>
+    <div class="pan-box neutral"><div class="lbl">${T("yoga")}</div>${v(pd.yoga)}</div>
+    <div class="pan-box neutral"><div class="lbl">${T("karana")}</div>${v(pd.karana)}</div>
+    <div class="pan-box good" style="grid-column:1/-1"><div class="lbl">${T("good")}</div>
+      <div class="val" style="font-size:15px;font-weight:400">${lang==="kn"?"ರಾಹು, ಯಮಗಂಡ ಮತ್ತು ಗುಳಿಕ ಕಾಲ ಹೊರತಾಗಿನ ಸಮಯದಲ್ಲಿ ಶುಭ ಕಾರ್ಯಗಳನ್ನು ಆರಂಭಿಸುವುದು ಸಾಂಪ್ರದಾಯಿಕ ನಂಬಿಕೆ.":"Traditionally, auspicious work is begun outside Rahu Kalam, Yamaganda and Gulika."}</div>
+    </div>`;
+  state.panSeg = seg;
+}
+
+/* ---------- Holidays ---------- */
+function renderHolidays() {
+  const rows = FESTIVALS.filter(f => f.govt && f.date).map(f => ({ date: f.date, kn: f.kn, en: f.en, type: f.cat }));
+  const extra = HOLIDAY_EXTRA.map(h => ({ date: h.date, kn: h.kn, en: h.en, type: h.type || "state" }));
+  const all = [...rows, ...extra].sort((a, b) => a.date.localeCompare(b.date));
+  const typeLabel = c => c === "national" ? T("typeNational") : c === "christian" ? T("typeChristian") : T("typeState");
+  document.getElementById("holBody").innerHTML = all.map(r => {
+    const p = parseKey(r.date);
+    return `<tr>
+      <td>${num(p.d)} ${monName(p.m)} ${num(p.y)}</td>
+      <td>${wdName(weekdayOf(p.y,p.m,p.d))}</td>
+      <td><b>${lang==="kn"?r.kn:r.en}</b><br><small style="color:var(--muted)">${lang==="kn"?r.en:r.kn}</small></td>
+      <td><span class="pill" style="background:${CAT[r.type]?.hex || "#8B1A1A"}">${typeLabel(r.type)}</span></td>
+    </tr>`;
+  }).join("");
+}
+
+/* ---------- Render dispatcher ---------- */
+function renderAll() {
+  if (state.page === "home") renderHome();
+  if (state.page === "monthly") renderMonth();
+  if (state.page === "yearly") renderYear();
+  if (state.page === "festivals") renderFestivals();
+  if (state.page === "panchanga") renderPanchanga();
+  if (state.page === "holidays") renderHolidays();
+}
+
+/* ---------- Utilities ---------- */
+function escapeHTML(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+}
+function printPage() {
+  toast(T("printHint"));
+  setTimeout(() => window.print(), 350);
+}
+
+/* ---------- Events ---------- */
+document.getElementById("langBtn").addEventListener("click", () => {
+  lang = lang === "kn" ? "en" : "kn"; applyLang();
+});
+
+document.getElementById("prevM").addEventListener("click", () => setMonth(state.y, state.m - 1));
+document.getElementById("nextM").addEventListener("click", () => setMonth(state.y, state.m + 1));
+document.getElementById("todayBtn").addEventListener("click", () => {
+  const t = todayIST();
+  if (t.y === YEAR) { state.y = YEAR; state.m = t.m; state.selected = keyOf(t.y, t.m, t.d); }
+  else { state.y = YEAR; state.m = 0; state.selected = null; toast(lang==="kn"?"ಇಂದು ೨೦೨೭ರ ಹೊರಗಿದೆ — ಜನವರಿ ತೋರಿಸಲಾಗಿದೆ":"Today is outside 2027 — showing January"); }
+  state.panDate = null;
+  renderAll();
+});
+document.getElementById("printBtn").addEventListener("click", printPage);
+document.getElementById("pdfBtn").addEventListener("click", printPage);
+document.getElementById("printYearBtn").addEventListener("click", printPage);
+document.getElementById("pdfYearBtn").addEventListener("click", printPage);
+
+document.getElementById("monthGrid").addEventListener("click", e => {
+  const btn = e.target.closest("[data-date]");
+  if (!btn) return;
+  state.selected = btn.dataset.date;
+  renderMonth();
+});
+
+document.getElementById("yearGrid").addEventListener("click", e => {
+  const card = e.target.closest("[data-goto-month]");
+  if (!card) return;
+  state.y = YEAR; state.m = Number(card.dataset.gotoMonth); state.selected = null;
+  location.hash = "monthly";
+});
+document.getElementById("yearGrid").addEventListener("keydown", e => {
+  if (e.key === "Enter") { const c = e.target.closest("[data-goto-month]"); if (c) c.click(); }
+});
+
+document.getElementById("festSearch").addEventListener("input", e => {
+  state.festQuery = e.target.value; renderFestivals();
+});
+document.getElementById("festChips").addEventListener("click", e => {
+  const c = e.target.closest("[data-chip]"); if (!c) return;
+  state.festFilter = c.dataset.chip; renderFestivals();
+});
+
+const panDate = document.getElementById("panDate");
+panDate.addEventListener("change", () => {
+  if (panDate.value && panDate.value.startsWith(String(YEAR))) { state.panDate = panDate.value; renderPanchanga(); }
+  else toast(lang==="kn"?"ದಯವಿಟ್ಟು ೨೦೨೭ರ ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ":"Please pick a 2027 date");
+});
+function shiftPan(days) {
+  const p = parseKey(state.panDate);
+  const d = new Date(Date.UTC(p.y, p.m, p.d + days));
+  if (d.getUTCFullYear() !== YEAR) return toast(lang==="kn"?"೨೦೨೭ರ ಹೊರಗೆ":"Outside 2027");
+  state.panDate = keyOf(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+  renderPanchanga();
+}
+document.getElementById("panPrev").addEventListener("click", () => shiftPan(-1));
+document.getElementById("panNext").addEventListener("click", () => shiftPan(1));
+document.getElementById("panToday").addEventListener("click", () => {
+  const t = todayIST();
+  state.panDate = t.y === YEAR ? keyOf(t.y, t.m, t.d) : `${YEAR}-01-01`;
+  renderPanchanga();
+});
+
+/* Delegated clicks: festival opens, sharing, reminders, closing modal */
+document.addEventListener("click", e => {
+  const openF = e.target.closest("[data-open-fest]");
+  if (openF) { openFest(openF.dataset.openFest); return; }
+  const shareF = e.target.closest("[data-share-fest]");
+  if (shareF) { shareFest(shareF.dataset.shareFest); return; }
+  const del = e.target.closest("[data-del]");
+  if (del) { removeReminder(Number(del.dataset.del)); renderMonth(); renderHome(); toast(lang==="kn"?"ಅಳಿಸಲಾಗಿದೆ":"Deleted"); return; }
+  const goDate = e.target.closest("[data-go-date]");
+  if (goDate) {
+    const p = parseKey(goDate.dataset.goDate);
+    state.y = p.y; state.m = p.m; state.selected = goDate.dataset.goDate;
+    closeModal(); location.hash = "monthly"; return;
+  }
+  if (e.target.closest("[data-close]") || e.target.id === "modal") { closeModal(); }
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closeModal();
+  if (e.key === "Enter" && e.target.matches(".fest")) openFest(e.target.dataset.openFest);
+});
+
+window.addEventListener("hashchange", routeFromHash);
+
+/* ---------- Boot ---------- */
+applyLang();
+routeFromHash();
+</script>
+</body>
+</html>
